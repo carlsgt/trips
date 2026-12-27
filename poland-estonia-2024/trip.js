@@ -1,7 +1,7 @@
 // Everything the page says about the trip, except the notes (notes.js) and the map (tools/area.js).
 // Estonia days are added to the end of the days list when they are ready.
 window.TRIP = {
-  name: 'Pilgrimage to Poland',
+  name: 'Poland - Tallinn 2024',
   short: 'Poland 2024',
   dates: 'July 27 to August 3',
   photo: 'jasna-gora.jpg',
