@@ -211,20 +211,25 @@ const turn = step => {
 /* Google's own map of a day's stops, with links that open each one in a phone's map app */
 const gdlg = $('gmap');
 let mapFrom = '#itinerary';
-// Google's embed address: the area to show, then each stop's name, place code and position
+// Google's embed address for the area that holds the day's stops. It cannot show the stops themselves.
 const embed = c => {
   const ps = c.stops.map(k => CITY.places[k]), lat = ps.map(p => p.at[0]), lon = ps.map(p => p.at[1]);
   const mid = a => (Math.min(...a) + Math.max(...a)) / 2, span = a => Math.max(...a) - Math.min(...a);
   const high = Math.max(span(lat) * 111000, span(lon) * 83000, 500) * 1.5 / 0.23;
-  const stop = p => `!4m${p.id ? 5 : 4}${p.id ? `!1s${encodeURIComponent(p.id)}` : ''}!2s${encodeURIComponent(p.q)}!3m2!1d${p.at[0]}!2d${p.at[1]}`;
-  const n = ps.reduce((t, p) => t + (p.id ? 6 : 5), 1);
-  return `https://www.google.com/maps/embed?pb=!1m${n + 15}!1m12!1m3!1d${high.toFixed(1)}!2d${mid(lon)}!3d${mid(lat)}!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m${n}!3e${c.mode === 'walking' ? 2 : 0}${ps.map(stop).join('')}!5e0!3m2!1sen!2sus`;
+  return `https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d${high.toFixed(1)}!2d${mid(lon).toFixed(5)}!3d${mid(lat).toFixed(5)}!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus`;
+};
+// Opens Google Maps with every stop of the day, in order
+const routeLink = c => {
+  const q = c.stops.map(k => encodeURIComponent(CITY.places[k].q)), mid = q.slice(1, -1);
+  return `https://www.google.com/maps/dir/?api=1&origin=${q[0]}&destination=${q[q.length - 1]}${mid.length ? `&waypoints=${mid.join('%7C')}` : ''}&travelmode=${c.mode}`;
 };
 const openMap = i => {
   const c = CITY.days[i + 1], enc = encodeURIComponent;
-  $('gmap-body').innerHTML = `<h2 id="gmap-t">Day ${i + 1} map</h2><p class="sub">${days[i].title}. The route is Google's suggestion, not the group's exact path.</p>
-    <iframe title="Google map of day ${i + 1}" src="${embed(c)}" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-    <h3>Open a stop in your map app</h3><ul>${c.stops.map(k => { const p = CITY.places[k]; return `<li><b class="num${k === 'hotel' ? ' hotel' : ''}">${number(c.stops, k)}</b><span class="where">${p.name}<small>${p.q}</small></span><span class="apps"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${enc(p.q)}">Google Maps</a><a target="_blank" rel="noopener" href="https://maps.apple.com/?q=${enc(p.name)}&ll=${p.at.join(',')}">Apple Maps</a></span></li>`; }).join('')}</ul>${c.off ? `<p class="none">${c.off}</p>` : ''}`;
+  $('gmap-body').innerHTML = `<h2 id="gmap-t">Day ${i + 1} map</h2><p class="sub">${days[i].title}</p>
+    <a class="mapbtn" target="_blank" rel="noopener" href="${routeLink(c)}">${mapIcon}<span>See all stops in Google Maps</span>${arrow}</a>
+    <iframe title="Google map of day ${i + 1}" src="${embed(c)}" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <p class="sub">The route in Google Maps is Google's suggestion, not the group's exact path.</p>
+    <h3>Open one stop</h3><ul>${c.stops.map(k => { const p = CITY.places[k]; return `<li><b class="num${k === 'hotel' ? ' hotel' : ''}">${number(c.stops, k)}</b><span class="where">${p.name}<small>${p.q}</small></span><span class="apps"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${enc(p.q)}">Google Maps</a><a target="_blank" rel="noopener" href="https://maps.apple.com/?q=${enc(p.name)}&ll=${p.at.join(',')}">Apple Maps</a></span></li>`; }).join('')}</ul>${c.off ? `<p class="none">${c.off}</p>` : ''}`;
   mapFrom = dlg.open ? `#day-${shown + 1}` : '#itinerary';
   if (!gdlg.open) gdlg.showModal();
   $('gmap-scroll').scrollTop = 0;

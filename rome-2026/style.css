@@ -258,3 +258,4 @@ span.src{min-height:34px;font-weight:400;color:var(--soft)}
   #gbtn span,#gbtn .go{display:none}
   .credit{font-size:9px}
 }
+#gmap .mapbtn{width:fit-content;margin-top:18px;text-decoration:none;font-weight:600}
