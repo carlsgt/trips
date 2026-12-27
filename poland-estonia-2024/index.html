@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pilgrimage to Poland 2024</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Daily guide for the pilgrimage to Poland, July 27 to August 3, 2024: route map, agenda and readings.">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css?v=2b23ce0c">
+</head>
+<body>
+<div class="bar">
+  <b id="t-short"></b>
+  <span class="span" id="t-days"></span>
+  <nav aria-label="Page"><a href="#itinerary">Itinerary</a><a href="#route">Map</a></nav>
+</div>
+<header class="hero">
+  <h1 id="t-name"></h1>
+  <p id="t-dates"></p>
+  <img id="t-photo" alt="" hidden>
+</header>
+
+<main>
+<section id="itinerary" class="journey" aria-labelledby="it-h">
+  <div class="head">
+    <h2 id="it-h">Day by day.</h2>
+    <p id="t-hint"></p>
+  </div>
+  <nav class="rail" id="rail" aria-label="Days"></nav>
+  <div class="stage">
+    <div class="days">
+      <div class="deck" id="deck" tabindex="0" role="group" aria-label="Itinerary cards. Use the left and right arrow keys."></div>
+      <div class="paddles"></div>
+    </div>
+    <figure class="map" id="route">
+      <svg id="map" role="img" aria-label="Map of the whole trip, with the route up to the chosen day"></svg>
+    </figure>
+  </div>
+  <p class="fine" id="t-fine"></p>
+</section>
+</main>
+
+<dialog id="day" aria-labelledby="day-t">
+  <div class="scroll" id="day-scroll">
+    <div class="day-art" id="day-art"></div>
+    <div class="day-body" id="day-body"></div>
+  </div>
+  <div class="foot">
+    <button type="button" id="d-prev">Previous</button>
+    <button type="button" id="d-close" class="close">Close</button>
+    <button type="button" id="d-next">Next</button>
+  </div>
+</dialog>
+<dialog id="note" aria-labelledby="note-t">
+  <div class="scroll note-body" id="note-scroll"><div id="note-body"></div></div>
+  <div class="foot"><button type="button" id="n-close" class="close">Close</button></div>
+</dialog>
+<noscript><p style="padding:20px">Please turn on JavaScript to see the day-by-day itinerary.</p></noscript>
+<script src="map.js?v=ea4797ae"></script>
+<script src="trip.js?v=9043712a"></script>
+<script src="notes.js?v=7b30faf9"></script>
+<script src="app.js?v=8fab61e7"></script>
+</body>
+</html>
