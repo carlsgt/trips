@@ -25,7 +25,7 @@ button:disabled{opacity:.35;cursor:default}
 .bar a:hover{color:var(--link)}
 
 .hero{text-align:center;padding-top:clamp(44px,7vw,88px);overflow:hidden}
-.hero h1{font-size:clamp(46px,9vw,104px);padding:0 var(--gut);max-width:11em;margin:0 auto}
+.hero h1{font-size:clamp(46px,7.4vw,104px);padding:0 var(--gut);max-width:14em;margin:0 auto}
 .hero p{margin:14px 0 clamp(30px,4.5vw,56px);font-size:clamp(21px,2.6vw,30px);color:var(--soft);letter-spacing:-.01em}
 .hero img{width:100%;height:clamp(280px,56svh,680px);object-fit:cover;object-position:var(--focus,50% 50%)}
 /* During the trip, get to today's card faster */
