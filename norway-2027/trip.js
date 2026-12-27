@@ -37,6 +37,7 @@ window.TRIP = {
       steps: ['Mass with Cistercian Sisters at Tautra.',
         'Morning spent exploring Tautra/Valberg.',
         'Transfer to Værnes Airport for a short one-hour domestic flight from Trondheim to Oslo.',
+        'One checked bag is included on this flight.',
         'Walking tour of Oslo and group dinner.'] },
     { date: '2027-06-19', title: 'Oslo – History & Heritage', short: 'Medieval Oslo, museums, and Vespers',
       notes: ['medievaloslo', 'katarina'], places: ['oslo'], overnight: 'Oslo central hotel',
