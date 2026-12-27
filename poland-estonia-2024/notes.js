@@ -13,6 +13,8 @@ const WADOWICE = `1999 homily|${V}homilies/1999/documents/hf_jp-ii_hom_19990616_
 const MERCY = `2002 homily|${V}homilies/2002/documents/hf_jp-ii_hom_20020817_shrine-divine-mercy.html`;
 const FAREWELL = `1979 farewell|${V}speeches/1979/june/documents/hf_jp-ii_spe_19790610_polonia-balice-congedo.html`;
 const KOLBE = '1983 homily|https://www.ewtn.com/catholicism/library/solemn-concelebration-in-the-city-of-the-immaculate-18-june-1983-26677';
+const TATRAS = '1997 news report|https://www.spokesman.com/stories/1997/jun/07/nostalgic-trip-home-for-pontiff-frail-pope-77/';
+const GIEWONT = `1997 homily|${V}homilies/1997/documents/hf_jp-ii_hom_19970606_zakopane.html`;
 const FAUSTINA = 'Vatican biography of St. Faustina|https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20000430_faustina_en.html';
 window.NOTES = {
   warsaw: { name: 'Warsaw', period: 'First visit home as pope, June 2, 1979',
@@ -82,6 +84,15 @@ window.NOTES = {
     know: [
       ['St. Faustina died in Krakow on October 5, 1938, aged 33. Her remains rest in the sanctuary.', FAUSTINA],
       ['The John Paul II Center displays the blood-stained cassock he wore when he was shot in 1981.', 'Krakow In Your Pocket|https://www.inyourpocket.com/krakow/john-paul-ii-centre_89802v']] },
+  zakopane: { name: 'Zakopane', period: 'Hikes as archbishop, and a visit as pope on June 6, 1997',
+    did: [
+      ['He often hiked and skied in this area while he was archbishop of Krakow.', TATRAS],
+      ['He celebrated Mass here in 1997, below the ski jump and "at the foot of the Cross on Mount Giewont".', GIEWONT],
+      ['Later that day he rode the cable car up Kasprowy Wierch.', TATRAS]],
+    came: [['The people of Zakopane had long invited him to visit.', GIEWONT]],
+    know: [
+      ['He said the cross on Giewont looks toward Zakopane and Krakow, and beyond.', GIEWONT],
+      ['The museum at his family home says that, of the mountains, the Tatras were closest to his heart.', 'Family Home Museum|https://domjp2.pl/en/new/the-winter-passions-of-karol-wojtyla']] },
   balice: { name: 'Balice Airport', period: 'End of the first visit home, June 10, 1979',
     did: [
       ['He said goodbye to Krakow and to Poland here at the end of his first visit as pope.', FAREWELL],

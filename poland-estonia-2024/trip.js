@@ -3,11 +3,11 @@
 window.TRIP = {
   name: 'Poland - Tallinn 2024',
   short: 'Poland 2024',
-  dates: 'July 27 to August 3',
+  dates: 'July 27 to August 4',
   photo: 'jasna-gora.jpg',
   photoAlt: 'Jasna Gora Monastery in Czestochowa under a bright, cloudy sky',
   photoFocus: '50% 60%',
-  caveat: 'From the tour company\'s itinerary, updated March 28, 2024.',
+  caveat: 'From the tour company\'s itinerary, updated March 28, 2024. The travelers added the Zakopane day.',
   bible: 'NABRE',
   theme: {
     button: 'See John Paul II\'s link to {place}',
@@ -152,12 +152,18 @@ window.TRIP = {
         'Return to Krakow.',
         'Afternoon at leisure.',
         'Dinner on your own.'] },
-    { date: '2024-08-03', title: 'Departure', short: 'Breakfast, then Krakow Balice Airport',
-      places: ['krakow'], notes: ['balice'], meals: 'B',
+    { date: '2024-08-03', title: 'Zakopane and the Tatras', short: 'A day of our own: hiking in the mountains and a step into Slovakia',
+      places: ['krakow', 'zakopane'], notes: ['zakopane'], overnight: 'Krakow',
       steps: [
-        'Buffet breakfast at the hotel.',
+        'An extra day in Krakow, added to the tour and planned on our own.',
+        'Travel from Krakow to Zakopane.',
+        'Go up into the Tatra Mountains for a day of hiking.',
+        'Cross briefly into Slovakia on the hike.',
+        'Return to Krakow.'] },
+    { date: '2024-08-04', title: 'Departure', short: 'Krakow Balice Airport',
+      places: ['krakow'], notes: ['balice'],
+      steps: [
         'Depart to Krakow Balice Airport.',
-        'Travel to the airport on your own.',
-        'The end of the program.'] }
+        'Travel to the airport on your own.'] }
   ]
 };
