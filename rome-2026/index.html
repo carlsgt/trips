@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Acton Pilgrimage to Rome 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Daily guide for the Acton pilgrimage to Rome, Assisi, and Castel Gandolfo, October 18 to 25, 2026.">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css?v=91e9239d">
+</head>
+<body>
+<div class="bar">
+  <b id="t-short"></b>
+  <span class="span" id="t-days"></span>
+  <nav aria-label="Page"><a href="#itinerary">Itinerary</a><a href="#route">Map</a></nav>
+</div>
+<header class="hero">
+  <h1 id="t-name"></h1>
+  <p id="t-dates"></p>
+  <img id="t-photo" alt="" hidden>
+</header>
+
+<main>
+<section id="itinerary" class="journey" aria-labelledby="it-h">
+  <div class="head">
+    <h2 id="it-h">Day by day.</h2>
+    <p id="t-hint"></p>
+  </div>
+  <nav class="rail" id="rail" aria-label="Days"></nav>
+  <div class="stage">
+    <div class="days">
+      <div class="deck" id="deck" tabindex="0" role="group" aria-label="Itinerary cards. Use the left and right arrow keys."></div>
+      <div class="paddles"></div>
+    </div>
+    <figure class="map" id="route">
+      <svg id="map" role="img" aria-label="Map of the whole trip, with the route up to the chosen day"></svg>
+      <button type="button" id="gbtn" class="mapbtn" hidden></button>
+      <small class="credit" id="t-credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">&copy; OpenStreetMap</a>, Overture Maps</small>
+    </figure>
+  </div>
+  <p class="fine" id="t-fine"></p>
+</section>
+</main>
+
+<dialog id="day" aria-labelledby="day-t">
+  <div class="scroll" id="day-scroll">
+    <div class="day-art" id="day-art"></div>
+    <div class="day-body" id="day-body"></div>
+  </div>
+  <div class="foot">
+    <button type="button" id="d-prev">Previous</button>
+    <button type="button" id="d-close" class="close">Close</button>
+    <button type="button" id="d-next">Next</button>
+  </div>
+</dialog>
+<dialog id="note" aria-labelledby="note-t">
+  <div class="scroll note-body" id="note-scroll"><div id="note-body"></div></div>
+  <div class="foot"><button type="button" id="n-close" class="close">Close</button></div>
+</dialog>
+<dialog id="gmap" aria-labelledby="gmap-t">
+  <div class="scroll note-body" id="gmap-scroll"><div id="gmap-body"></div></div>
+  <div class="foot"><button type="button" id="g-close" class="close">Close</button></div>
+</dialog>
+<noscript><p style="padding:20px">Please turn on JavaScript to see the day-by-day itinerary.</p></noscript>
+<script src="map.js?v=e8f327e0"></script>
+<script src="city.js?v=b67b089f"></script>
+<script src="trip.js?v=c525f9df"></script>
+<script src="notes.js?v=24c73705"></script>
+<script src="app.js?v=b694a8be"></script>
+</body>
+</html>
