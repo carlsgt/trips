@@ -259,3 +259,29 @@ span.src{min-height:34px;font-weight:400;color:var(--soft)}
   .credit{font-size:9px}
 }
 #gmap .mapbtn{width:fit-content;margin-top:18px;text-decoration:none;font-weight:600}
+
+/* Restaurants page, and the button that leads to it */
+.bar .eat{display:flex;align-items:center;gap:9px;height:36px;padding:0 15px;border-radius:18px;background:var(--blue);color:#fff;font-size:15px;font-weight:600;white-space:nowrap}
+.bar .eat:hover{background:#0077ed;color:#fff}
+.bar .eat .go{width:7px;height:12px}
+.bar nav{margin-left:auto}
+.eats{background:var(--mist)}
+.eats main{max-width:920px;margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) max(48px,env(safe-area-inset-bottom,0px))}
+.eats h1{font-size:clamp(42px,8vw,80px)}
+.eats .lead{margin-top:12px;font-size:clamp(19px,2vw,24px);line-height:1.4;color:var(--soft)}
+.eats h2{margin:40px 0 12px;font-size:clamp(23px,2.6vw,28px);letter-spacing:-.02em}
+.eats ul{list-style:none;margin:0;padding:0 24px;background:#fff;border-radius:var(--round)}
+.eats li{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding:22px 0}
+.eats li+li{border-top:1px solid var(--line)}
+.place{flex:1 1 300px}
+.eats h3{margin-top:2px;font-size:25px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.place p:last-child{margin-top:5px;font-size:16px;line-height:1.4;color:var(--soft)}
+.acts2{flex:0 1 330px;display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+.acts2 a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 12px;border-radius:23px;background:#e8e8ed;color:var(--ink);font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
+.acts2 .main{background:var(--blue);color:#fff}
+.acts2 .site{background:var(--ink);color:#fff}
+.acts2 .go{width:7px;height:12px}
+.acts2 small{grid-column:1/-1;font-size:14px;line-height:1.35;color:var(--soft)}
+@media(max-width:700px){.acts2{flex:1 1 100%}.eats ul{padding:0 18px}}
+.eats main .fine{display:block;margin-top:30px;padding:0;text-align:left}
+@media(max-width:639px){.bar .span{display:none}}
